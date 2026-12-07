@@ -2,21 +2,17 @@
 layout: default
 ---
 <div class="bg-light">
-  <div class="row">
-    <div class="col-12 col-md">
-
-      <div class="pt-5">
-        <h1 class="py-3">About <span class="text-primary">Me</span></h1>
-        <p class="fs-4 fw-normal">{{page.description_short | html}}</p>
-        <p class="fs-5 fw-lighter py-3">{{page.description_long | escape}}</p>
-      </div>
-    </div>
-
-    <div class="col-12 col-md text-center pt-md-3">
+  <div class="row about-intro">
+    <div class="col-12 col-lg-6 order-2 about-intro-image text-center pt-md-3">
       {% if page.main_img %}
         <img class="img-fluid pt-0 mt-md-5" src="{{ page.main_img }}" title="{{ page.main_img_comment | strip_html | escape }}" alt="{{ page.main_img_comment | strip_html | escape }}">
         <!-- {{ page.main_img_comment | strip_html | escape }} -->
       {% endif %}
+    </div>
+    <div class="col-12 col-lg-6 order-1 pt-5">
+      <h1 class="py-3">About <span class="text-primary">Me</span></h1>
+      <p class="fs-4 fw-normal">{{page.description_short | html}}</p>
+      <p class="fs-5 fw-lighter py-3">{{page.description_long | escape}}</p>
     </div>
   </div>
 
@@ -28,7 +24,7 @@ layout: default
       {%- endfor -%}
     </div>
 
-    <div class="col-12 col-lg-8 col-xxl-6 my-2">
+    <div class="col-12 col-lg-8 my-2">
       <h5 class="py-3">Experience</h5>
       <dl class="row">
         {% assign experience_sorted = page.experience | reverse %}
@@ -41,13 +37,13 @@ layout: default
           {% endif %}
           {% assign first = false %}
             <summary>
-              <strong class="d-inline-block" style="width: 120px;">{{item.duration | escape}}</strong>
+              <strong class="d-inline-block" style="width: 95px;">{{item.duration | escape}}</strong>
               <div class="tech d-inline-block">
                 {% for tech in item.tech limit:2 %}
                   <span class="badge text-bg-secondary">{{tech | escape}}</span>
                 {% endfor %}
               </div>
-              <span class="d-block d-sm-inline-block">{{item.title | escape}}</span>
+              <span class="d-block d-sm-inline">{{item.title | escape}}</span>
             </summary>
             {% for tech in item.tech %}
               <span class="badge text-bg-secondary">{{tech | escape}}</span>
@@ -58,13 +54,15 @@ layout: default
       </dl>
     </div>
 
-    <div class="col-lg-4 col-xxl-6 d-none d-lg-block">
+    <div class="col-lg-4 my-2 d-none d-lg-block align-self-center">
       <div class="row">
-        <div class="col-12 col-md-9 m-auto">
+        <div class="col-12 col-xl-11 ms-auto">
           <h5 class="py-3">Skills</h5>
-          {%- for skill in page.skills -%}
-            <span class="badge rounded-pill text-bg-primary my-1 me-1 fs-6">{{skill | escape}}</span>
-          {%- endfor -%}
+          <div class="text-center">
+            {%- for skill in page.skills -%}
+              <span class="badge rounded-pill text-bg-primary my-1 me-1 fs-6">{{skill | escape}}</span>
+            {%- endfor -%}
+          </div>
         </div>
       </div>
     </div>

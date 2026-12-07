@@ -17,6 +17,30 @@ article {
 }
 
 // About page
+.about-intro {
+  @include media-breakpoint-only(md) {
+    display: flow-root;
+
+    .about-intro-image {
+      float: right;
+      width: 50%;
+    }
+  }
+
+  @include media-breakpoint-only(lg) {
+    @media (orientation: landscape) {
+      .about-intro-image {
+        align-self: center;
+        padding-top: 0 !important;
+
+        img {
+          margin-top: 0 !important;
+        }
+      }
+    }
+  }
+}
+
 details[open] {
   summary .tech {
     display: none !important;

@@ -7,121 +7,209 @@ main_img_comment: Image by Keo Dara
 description_short: >
   I'm Andrew Guk, Developer <br> from Lviv, Ukraine
 description_long: >
-  I have over 10 years of experience working in product development in Marketplaces and SaaS using Ruby on Rails and Vue.js.
-  I provide web app development as a service, building valued online platforms, tools and integrations for businesses and charities,
-  suppliers and organizations, and helping them to grow their products, fundraising programs, and sales with trust and understanding.
+  I have over 10 years of experience building web applications end to end — backend services, APIs, data and analytics layers, and front-end applications.
+  My recent work focuses on multi-tenant SaaS, analytics platforms, and AI-enabled products using Go and Ruby on Rails on the backend alongside TypeScript, Vue/Nuxt, and React/Next.js on the front end.
+  As a Claude Certified Developer, I integrate LLM capabilities (Anthropic Claude, Azure OpenAI, Azure AI Foundry), design semantic analytics layers, and drive spec-driven, AI-assisted engineering workflows.
 
 skills:
-  - Ruby
-  - Golang
   - TypeScript
   - JavaScript
-  - Vue.js
+  - Ruby
+  - Go
+  - Python
+  - Vue 3
   - Nuxt.js
-  - Ruby on Rails
-  - SQL
-  - HTML/CSS
-  - Services
-  - REST
   - React
   - Next.js
+  - Ruby on Rails
+  - Nest.js
+  - Pinia / TanStack Query
   - Tailwind CSS
-  - Bootstrap
-  - Fundraising
-  - eCommerce
+  - PostgreSQL
+  - Snowflake
+  - Cube
+  - SQL
+  - REST & OpenAPI
+  - AI / LLMs
+  - Claude Code
+  - Azure AI Foundry
+  - OIDC / RBAC
+  - Docker
+  - Kubernetes
+  - AWS / Azure
+  - Vitest / Playwright
+  - RSpec
   - Stripe
 
 experience:
-  - title: Forum CMS Database converter
+  - title: Database converter for forum CMS
     duration: 9 months
-    tech: PHP
-    description: Project goal is  to develop forum based on CMS, which named Simple Machines Forum, that gives ability for site owner downgrade the version of SMF on his hosting server. Works with all sizes MySQL databases. Oriented on users that have not any special technical skills in DB development.
-  - title: Interview platform
-    duration: 12 months
-    tech: PHP
-    description: "The commercial project that provides the way for companies to make video interviews with candidates from all over the world and get the best of them for vacancies. The main purpose was to deploy a system that allows companies to create own accounts and pages that meet company style and where candidates can pass their interview. Every person, in turn, can view the progress of his or her interview."
-  - title: Ecommerce Web Store
-    duration: 12 months
-    tech: Ruby
-    description: "The system that provides an ability for a company to make own commercial Web Store and manage storefront in an easy way. The system supports multiple roles such as admins, resellers, users etc. The main idea was to allow resellers and users easily add a new product by simplifying the way of adding. Every person has the ability to set up own unique designed product, edit the properties of material, size etc. and order it in a couple of days. Benefit for the company is to get more profit with fewer costs."
-  - title: Site support (backuping) system
-    duration: 6 months
     tech:
       - PHP
-      - Pure JS
-    description: "A project that oriented on website administrators, managers, and developers. The application gives administrator ability to perform backups of the sites that he manages and prevent the data loss. Project contains two parts: administrator with multiple domain management ability and client single domain management."
+      - MySQL
+    description: "The goal was to develop a tool for a forum CMS (Simple Machines Forum) that gives site owners the ability to downgrade the version of SMF on their hosting server. It works with MySQL databases of all sizes and is oriented at users without special technical skills in database development."
+  - title: Site support system
+    duration: 13 months
+    tech:
+      - PHP
+      - MySQL
+    description: "Project oriented at website administrators, managers and developers. The application gives an administrator the ability to perform backups of the sites they manage and prevent data loss. It contains two parts: an administrator area with multi-domain management and a client area for single-domain management."
+  - title: Interview platform
+    duration: 12 months
+    tech:
+      - Ruby
+      - Ruby on Rails
+      - JavaScript
+      - AngularJS
+      - Bootstrap
+      - MySQL
+    description: "Commercial project that gives companies a way to run video interviews with candidates from all over the world and select the best of them for vacancies. The main purpose was to deploy a system allowing companies to create their own accounts and branded pages where candidates take their interview, with every candidate able to view the progress of their own interview."
+  - title: Ecommerce Web Store
+    duration: 12 months
+    tech:
+      - Ruby
+      - Ruby on Rails
+      - AngularJS
+      - Bootstrap
+      - MongoDB
+    description: "System that provides the ability for a company to build its own commercial web store and manage the storefront in an easy way. It supports multiple roles such as admins, resellers and users. The main idea was to let resellers and users add new products through a simplified flow — every person can set up their own uniquely designed product, edit material and size properties, and order it within a couple of days, giving the company more profit at lower cost."
   - title: Release Package and Deploy System Web Console
     duration: 10 months
-    tech: Ruby
-    description: "Automation solution for managing deployments and updates of complex business critical Applications from Development to Production. The product provides seamless application deployment automation while automating the discovery, configuration management and correction of middleware, databases, operating systems, and environments configurations within the deployment process."
+    tech:
+      - Ruby
+      - Ruby on Rails
+      - JavaScript
+      - jQuery
+      - Bootstrap
+      - Robot Framework
+      - PostgreSQL
+    description: "Automation solution for managing deployments and updates of complex, business-critical applications from Development to Production. The product provides seamless application deployment automation while automating the discovery, configuration management and correction of middleware, databases, operating systems and environment configurations within the deployment process."
   - title: Messenger communication web tool
     duration: 4 months
     tech:
-      - Ruby
-      - Ruby On Rails
-    description: "Communication solution designed to connect users on existing platform. Gives ability to send both messages and media files using Twilio service."
+      - React
+      - PHP
+      - JavaScript
+      - Laravel
+      - Twilio SDK
+    description: "Communication solution designed to connect users on existing platforms. It provides the ability to send both messages and media files through the Twilio service, with conversation history and delivery status surfaced in the web interface."
   - title: Online bet selling platform
     duration: 6 months
     tech:
-      - Node.JS
-      - Express
+      - Node.js
       - React
-    description: "Platform used on online gambling site, allows persons to sell their predictions like products on local marketplace."
-  - title: Test Collector Dashboard
+      - JavaScript
+      - Express.js
+      - PostgreSQL
+    description: "Platform used on online gambling sites that allows people to sell their predictions as products on a local marketplace, covering listing, purchase and settlement flows."
+  - title: Results collection console for a variety of test platforms
     duration: 16 months
     tech:
-      - Ruby
-      - Vue 2
-      - Golang
-    description: "Automation solution for managing applications testing process. The product provides ability to start, update and grow information from numerous services aimed on testing APIs or UI and manage results for CI processes of customer products."
-  - title: eCommerce quotation platform / reporting tool
-    duration: 13 months
-    tech:
+      - Ruby on Rails
+      - Go
       - Ruby
       - TypeScript
+      - Vue.js
+      - Sidekiq
+      - PostgreSQL
+      - Docker
+    description: "Automation solution for managing the application testing process. The product collects, updates and consolidates results from numerous services aimed at testing APIs or UI, and manages those results for the CI processes of customer products, giving teams a single console for test health across platforms."
+  - title: eCommerce quotation platform with reporting tool
+    duration: 13 months
+    tech:
+      - Node.js
       - Vue.js
       - Python
       - Django
       - MySQL
-    description: "Software solution for managing customer quotes. The product gives ability for manager person to create customer, collect predefined quotes with custom options for any customer, and proceed to their account with single login bridge after to have instant pay feature."
-  - title: Fundraising Platform
+    description: "Software solution for managing customer quotes. The product gives a manager the ability to create a customer, assemble predefined quotes with custom options for that customer, and move into the customer's account through a single login bridge to use an instant-pay feature. A reporting tool exposes quote and conversion metrics to management."
+  - title: Fundraising platform
     duration: 30 months
     tech:
-      - Ruby
-      - Golang
-      - Ruby On Rails
-      - MySQL
-    description: "Online platform and tools to help businesses manage their product fundraising business, make raising money for local organizations of various type."
+      - Go
+      - Ruby on Rails
+      - MariaDB
+      - Docker
+    description: "Online platform and toolset helping businesses run product fundraising campaigns and making it easier for local organizations of various types to raise money. The system covers campaign setup, order collection, participant tracking and payout reporting."
   - title: Comprehensive Signup and Payment Solution
     duration: 6 months
     tech:
-      - TypeScript
       - Vue 3
-      - Vite
       - Express.js
-    description: "The Seamless Self-Service Portal is designed to provide simplicity and efficiency for both  customers and company colleagues across the business. It offers a consistent user experience and automates repetitive tasks, making them more intuitive and user-friendly."
+      - Vite
+      - PayPal API
+      - Google Sheets API
+      - AWS
+    description: "Multi-step signup and payment solution with client- and server-side validation, built with Vue and Vite on the front end and Express.js on the back end. PayPal is integrated as the payment gateway in the final step to securely process payments, and Google Sheets is used as the operational data store for user information, payment IDs and statuses, giving non-technical staff direct visibility of submissions."
   - title: Organization Self-Service Portal
     duration: 12 months
     tech:
-      - TypeScript
-      - React
+      - Go
       - Next.js
+      - React
+      - Auth.js
+      - Prisma
+      - PostgreSQL
+      - MUI
       - Tailwind CSS
-      - Zod
-      - PostgeSQL
-    description: "Designed and implemented a robust signup forms solution with validation using Vue and Vite for the frontend, and Express.js for the backend. Integrated PayPal as the payment gateway in the final steps to securely process payments. Leveraged Google Sheets to store and manage all user information, including payment IDs and statuses, ensuring seamless data tracking and retrieval."
-  - title: Data Orchestration
+      - Azure
+    description: "Self-service portal designed to provide simplicity and efficiency for both customers and company colleagues across the business. It offers a consistent user experience across previously disconnected internal tools and automates repetitive back-office tasks, making them more intuitive and significantly reducing manual handling."
+  - title: Data Orchestration Platform for the Education Domain
     duration: 8 months
     tech:
-      - Ruby
+      - Go
+      - Nuxt 3
       - TypeScript
       - Vue 3
-      - Nuxt.js
+      - Pinia
+      - Auth.js
       - Zod
-      - NuxtAuth.js
-      - Ruby On Rails
       - Tailwind CSS
-      - PostgeSQL
-    description: "The project builds a system to unify data flows, reduce duplication, and improve reliability. It sets consistent rules, defines a person in the education domain, and manages entities across applications. The system centralizes data storage, improves visibility, and supports better decision-making."
-  
+      - PostgreSQL
+    description: "System that unifies data flows between customer source systems and downstream applications — reducing duplication, establishing a single definition of a person in the education domain, and managing entity mapping, ingestion conflicts and guardian rules across applications. The platform centralizes data storage, improves visibility into ingestion runs and supports better decision-making for administrators."
+  - title: Tax credit claims and compliance platform
+    duration: 4 months
+    tech:
+      - TypeScript
+      - Nest.js
+      - MongoDB
+      - AWS
+      - Vercel
+      - Docker
+    description: "Platform that automates R&D tax credit claims and compliance processes, minimizing audit risk and operational costs through seamless integration with existing software development workflows. Claim evidence is assembled from the customer's own engineering tooling and turned into reviewable reports for finance and compliance staff."
+  - title: Multi-Tenant SaaS Platform
+    duration: 24 months
+    tech:
+      - Nuxt 4
+      - TypeScript
+      - Vue 3
+      - Pinia
+      - PrimeVue
+      - Tailwind CSS
+      - PostgreSQL
+      - Drizzle ORM
+      - Zod
+      - Azure AI Foundry
+      - Azure OpenAI
+      - Docker
+      - Kubernetes
+    description: "Full-stack SaaS application with organization-scoped RBAC, subscription billing, background processing, and self-hosted Azure AI Foundry / Azure OpenAI integrations. Built with Nuxt, Vue 3, TypeScript, PostgreSQL and Drizzle ORM, with multilingual interfaces, PDF exports, and containerized deployment on Kubernetes."
+  - title: Centralized Analytics Platform for an AI-Powered Engagement Product
+    duration: 15 months
+    tech:
+      - Ruby on Rails
+      - Nuxt 4
+      - TypeScript
+      - Vue 3
+      - Pinia
+      - TanStack Query
+      - PrimeVue
+      - AG Grid
+      - Tailwind CSS
+      - Snowflake
+      - Cube
+      - PostgreSQL
+      - OIDC/SSO
+    description: "Multi-tenant analytics and reporting platform that gives organization administrators a single view of community engagement, website traffic and campus activity, alongside quality metrics for the product's AI assistant — question volume, top topics, answer success rate and session satisfaction. Built around a Cube semantic layer over a Snowflake warehouse, exposed through Rails APIs and a Nuxt 4 single-page application, with tenant isolation enforced at the data layer."
+
 ---
