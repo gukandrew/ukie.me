@@ -2,8 +2,8 @@
 layout: about
 permalink: /
 
-main_img: /assets/programmer-3.gif
-main_img_comment: Image by Keo Dara
+main_img: /assets/programmer.svg
+main_img_comment: Animated developer workspace illustration
 description_short: >
   I'm Andrew Guk, Developer <br> from Lviv, Ukraine
 description_long: >

@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Animated programmer workspace illustration">
+  <defs>
+    <linearGradient id="bgBlob" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e6f4ed"/>
+      <stop offset="100%" stop-color="#d2ede0"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#198754"/>
+      <stop offset="100%" stop-color="#146c43"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#20c997"/>
+      <stop offset="100%" stop-color="#198754"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <filter id="appleGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#ffffff" flood-opacity="0.9"/>
+    </filter>
+    <clipPath id="codeCardClip">
+      <rect x="16" y="108" width="206" height="122" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-9px); }
+    }
+    @keyframes floatMed {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(8px); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes typeLine1 {
+      0%, 10% { width: 0px; }
+      35%, 85% { width: 92px; }
+      95%, 100% { width: 0px; }
+    }
+    @keyframes typeLine2 {
+      0%, 28% { width: 0px; }
+      55%, 85% { width: 118px; }
+      95%, 100% { width: 0px; }
+    }
+    @keyframes typeLine3 {
+      0%, 48% { width: 0px; }
+      72%, 85% { width: 74px; }
+      95%, 100% { width: 0px; }
+    }
+    @keyframes handLeft {
+      0%, 100% { transform: translateY(0px); }
+      35% { transform: translateY(-1.2px); }
+      70% { transform: translateY(0.5px); }
+    }
+    @keyframes handRight {
+      0%, 100% { transform: translateY(0px); }
+      40% { transform: translateY(0.5px); }
+      75% { transform: translateY(-1.2px); }
+    }
+    @keyframes headNod {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(1.6deg); }
+    }
+    @keyframes steamRise {
+      0% { transform: translateY(6px); opacity: 0; }
+      30% { opacity: 0.7; }
+      100% { transform: translateY(-18px); opacity: 0; }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.55; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    @keyframes barPulse1 {
+      0%, 100% { transform: scaleY(0.75); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes barPulse2 {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(0.65); }
+    }
+    @keyframes barPulse3 {
+      0%, 100% { transform: scaleY(0.6); }
+      50% { transform: scaleY(1); }
+    }
+
+    .float-1 { animation: floatSlow 4.8s ease-in-out infinite; }
+    .float-2 { animation: floatMed 4.2s ease-in-out infinite 0.7s; }
+    .float-3 { animation: floatReverse 5.2s ease-in-out infinite 0.3s; }
+    .float-4 { animation: floatSlow 5.6s ease-in-out infinite 1.2s; }
+    .cursor { animation: blink 1s step-end infinite; }
+    .code-line-1 { animation: typeLine1 5s ease-in-out infinite; }
+    .code-line-2 { animation: typeLine2 5s ease-in-out infinite; }
+    .code-line-3 { animation: typeLine3 5s ease-in-out infinite; }
+    .hand-l { animation: handLeft 2.4s ease-in-out infinite; }
+    .hand-r { animation: handRight 2.7s ease-in-out infinite; }
+    .head-group { transform-origin: 400px 300px; animation: headNod 4.5s ease-in-out infinite; }
+    .steam-1 { animation: steamRise 2.8s ease-out infinite; }
+    .steam-2 { animation: steamRise 2.8s ease-out infinite 0.9s; }
+    .steam-3 { animation: steamRise 2.8s ease-out infinite 1.8s; }
+    .ai-sparkle { transform-origin: 644px 132px; animation: pulseGlow 2.6s ease-in-out infinite; }
+    .bar-1 { transform-origin: 664px 298px; animation: barPulse1 3.2s ease-in-out infinite; }
+    .bar-2 { transform-origin: 684px 298px; animation: barPulse2 3.2s ease-in-out infinite 0.3s; }
+    .bar-3 { transform-origin: 704px 298px; animation: barPulse3 3.2s ease-in-out infinite 0.6s; }
+    .bar-4 { transform-origin: 724px 298px; animation: barPulse1 3.2s ease-in-out infinite 0.9s; }
+  </style>
+
+  <!-- Soft organic backdrop blob -->
+  <!-- <path d="M116,320 C96,204 176,82 316,62 C446,44 584,68 666,154 C744,234 744,376 668,464 C592,550 456,566 324,552 C194,538 136,436 116,320 Z" fill="url(#bgBlob)"/> -->
+
+  <!-- Subtle background decorative shapes -->
+  <circle cx="92" cy="74" r="7" fill="#20c997" opacity="0.45" class="float-4"/>
+  <circle cx="754" cy="204" r="5" fill="#198754" opacity="0.35" class="float-2"/>
+  <circle cx="110" cy="568" r="6" fill="#198754" opacity="0.3" class="float-3"/>
+  <g stroke="#198754" stroke-width="2.5" stroke-linecap="round" opacity="0.35" class="float-1">
+    <line x1="564" y1="52" x2="576" y2="52"/>
+    <line x1="570" y1="46" x2="570" y2="58"/>
+  </g>
+  <g stroke="#20c997" stroke-width="2.5" stroke-linecap="round" opacity="0.45" class="float-3">
+    <line x1="36" y1="360" x2="48" y2="360"/>
+    <line x1="42" y1="354" x2="42" y2="366"/>
+  </g>
+
+  <!-- Soft shadow beneath desk -->
+  <ellipse cx="400" cy="554" rx="356" ry="12" fill="#cbd5e1" opacity="0.45"/>
+
+  <!-- Desk Surface -->
+  <rect x="36" y="510" width="728" height="26" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="52" y="536" width="696" height="10" rx="4" fill="#e2e8f0"/>
+
+  <!-- Potted Plant (left of desk) -->
+  <g transform="translate(116, 510) scale(1.85) translate(-206, -410)">
+    <path d="M204,378 C192,356 176,348 166,356 C164,366 178,382 204,386 Z" fill="#198754"/>
+    <path d="M208,376 C220,350 236,344 244,354 C244,366 230,380 208,386 Z" fill="#20c997"/>
+    <path d="M206,378 C202,346 206,332 214,334 C220,342 216,364 208,382 Z" fill="#157347"/>
+    <path d="M188,384 L224,384 L218,410 L194,410 Z" fill="#d97706"/>
+    <rect x="184" y="380" width="44" height="7" rx="3.5" fill="#f59e0b"/>
+  </g>
+
+  <!-- Steaming Coffee Mug (right of desk) -->
+  <g transform="translate(684, 510) scale(1.85) translate(-579, -410)">
+    <path d="M568,368 C565,360 572,356 569,348" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" class="steam-1"/>
+    <path d="M578,366 C575,358 582,354 579,346" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" class="steam-2"/>
+    <path d="M588,368 C585,360 592,356 589,348" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" class="steam-3"/>
+    <path d="M594,383 C604,383 604,401 594,401" fill="none" stroke="#dc3545" stroke-width="4" stroke-linecap="round"/>
+    <rect x="562" y="376" width="34" height="34" rx="6" fill="#dc3545"/>
+    <rect x="567" y="384" width="24" height="6" rx="3" fill="#ffffff" opacity="0.25"/>
+  </g>
+
+  <!-- Developer Character (1.5x larger hero centerpiece!) -->
+  <g transform="translate(400, 510) scale(2.75) translate(-400, -410)">
+    <!-- Chair back -->
+    <rect x="344" y="294" width="112" height="92" rx="22" fill="#334155"/>
+
+    <!-- Torso / Hoodie (tucked behind laptop) -->
+    <path d="M348,408 C350,350 366,328 400,328 C434,328 450,350 452,408 Z" fill="url(#hoodieGrad)"/>
+    <!-- Bent arms resting on desk, curving inward behind laptop onto keyboard -->
+    <g class="hand-l">
+      <path d="M356,342 C338,350 330,372 332,394 C333,403 340,406 349,405 L354,394 C347,393 344,386 346,374 L358,360 Z" fill="#157347"/>
+    </g>
+    <g class="hand-r">
+      <path d="M444,342 C462,350 470,372 468,394 C467,403 460,406 451,405 L446,394 C453,393 456,386 454,374 L442,360 Z" fill="#157347"/>
+    </g>
+    <!-- Hoodie collar & drawstrings -->
+    <path d="M376,332 Q400,350 424,332" fill="none" stroke="#0f5132" stroke-width="4" stroke-linecap="round"/>
+    <line x1="390" y1="344" x2="388" y2="368" stroke="#d1fae5" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="410" y1="344" x2="412" y2="368" stroke="#d1fae5" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Head with Pompadour & Beard -->
+    <g class="head-group">
+      <!-- Neck -->
+      <rect x="390" y="316" width="20" height="16" rx="7" fill="#ecc0a0"/>
+      <!-- Ears -->
+      <circle cx="370" cy="291" r="7" fill="#fbd3b6" stroke="#3b3242" stroke-width="2"/>
+      <circle cx="430" cy="291" r="7" fill="#fbd3b6" stroke="#3b3242" stroke-width="2"/>
+      <!-- Swept-up pompadour hair -->
+      <path d="M370,287 C363,274 363,254 377,236 C382,246 392,247 405,248 C425,249 434,262 430,287 Z" fill="#b88255" stroke="#3b3242" stroke-width="2.4" stroke-linejoin="round"/>
+      <!-- Pompadour highlight -->
+      <path d="M378,243 C386,251 397,252 409,253 C418,254 423,258 425,264" fill="none" stroke="#cf9a6c" stroke-width="3" stroke-linecap="round"/>
+      <!-- Face -->
+      <path d="M372,286 C372,272 379,264 388,264 C394,264 397,267 400,267 C403,267 406,264 412,264 C421,264 428,272 428,286 L428,302 C428,318 416,326 400,326 C384,326 372,318 372,302 Z" fill="#fbd3b6" stroke="#3b3242" stroke-width="2.2"/>
+      <!-- Full rounded beard (solid lower jaw, no cheek-to-cheek seam) -->
+      <path d="M372,299 L428,299 C428,321 416,333 400,333 C384,333 372,321 372,299 Z" fill="#b88255"/>
+      <path d="M372,299 C372,321 384,333 400,333 C416,333 428,321 428,299" fill="none" stroke="#3b3242" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Subtle beard whisker strokes -->
+      <g stroke="#6e4b2f" stroke-width="1.6" stroke-linecap="round">
+        <line x1="383" y1="316" x2="383" y2="320"/>
+        <line x1="391" y1="322" x2="391" y2="326"/>
+        <line x1="400" y1="320" x2="400" y2="325"/>
+        <line x1="409" y1="322" x2="409" y2="326"/>
+        <line x1="417" y1="316" x2="417" y2="320"/>
+      </g>
+      <!-- Thick expressive eyebrows -->
+      <rect x="379" y="276" width="14" height="5" rx="2.5" fill="#b88255" stroke="#3b3242" stroke-width="1.6"/>
+      <rect x="407" y="276" width="14" height="5" rx="2.5" fill="#b88255" stroke="#3b3242" stroke-width="1.6"/>
+      <!-- Happy eyes -->
+      <path d="M381,290 Q386,284 391,290" fill="none" stroke="#3b3242" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M409,290 Q414,284 419,290" fill="none" stroke="#3b3242" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Small smile peeking beneath mustache -->
+      <path d="M394,306 Q400,313 406,306 Z" fill="#e87a7a" stroke="#3b3242" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Sculpted mustache covering upper beard seam -->
+      <path d="M400,299 C394,294 385,295 373,301 C381,309 394,309 400,303 C406,309 419,309 427,301 C415,295 406,294 400,299 Z" fill="#c99364" stroke="#3b3242" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Open MacBook in front of developer (proper ~16:10 lid proportions) -->
+    <!-- Aluminum lid back -->
+    <rect x="342" y="338" width="116" height="68" rx="6" fill="#cfd9e3" stroke="#94a3b8" stroke-width="1.8"/>
+    <!-- Centered bright glowing Apple logo -->
+    <g transform="translate(392.4, 362.5) scale(0.63)" fill="#ffffff" filter="url(#appleGlow)">
+      <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+    </g>
+    <!-- Matching-width bottom hinge & base edge -->
+    <rect x="342" y="405" width="116" height="4.5" rx="2" fill="#94a3b8"/>
+    <rect x="364" y="405" width="72" height="2" rx="1" fill="#475569"/>
+  </g>
+
+  <!-- Floating Card 1: Dark Code & Terminal Window (top-left) -->
+  <g class="float-1" filter="url(#cardShadow)">
+    <rect x="16" y="108" width="206" height="122" rx="10" fill="url(#screenGrad)"/>
+    <g clip-path="url(#codeCardClip)">
+      <rect x="16" y="108" width="206" height="20" fill="#0f172a"/>
+      <circle cx="30" cy="118" r="3" fill="#fb7185"/>
+      <circle cx="40" cy="118" r="3" fill="#fbbf24"/>
+      <circle cx="50" cy="118" r="3" fill="#34d399"/>
+      <rect x="30" y="138" width="36" height="5" rx="2.5" fill="#38bdf8"/>
+      <rect x="72" y="138" width="54" height="5" rx="2.5" fill="#e2e8f0"/>
+      <rect x="132" y="138" width="28" height="5" rx="2.5" fill="#20c997"/>
+      <rect x="38" y="150" width="92" height="5" rx="2.5" fill="#34d399" class="code-line-1"/>
+      <rect x="38" y="162" width="118" height="5" rx="2.5" fill="#94a3b8" class="code-line-2"/>
+      <rect x="46" y="174" width="74" height="5" rx="2.5" fill="#fbbf24" class="code-line-3"/>
+      <rect x="26" y="190" width="186" height="30" rx="5" fill="#0b1220"/>
+      <text x="34" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" fill="#20c997">$ deploy --prod</text>
+      <rect x="166" y="199" width="7" height="13" rx="1" fill="#20c997" class="cursor"/>
+    </g>
+  </g>
+
+  <!-- Floating Card 2: AI / LLM Sparkle Card (top-right) -->
+  <g class="float-2" filter="url(#cardShadow)">
+    <rect x="612" y="96" width="132" height="72" rx="12" fill="#ffffff"/>
+    <circle cx="644" cy="132" r="18" fill="#e6f4ed"/>
+    <g class="ai-sparkle">
+      <path d="M644,120 L647,129 L656,132 L647,135 L644,144 L641,135 L632,132 L641,129 Z" fill="url(#accentGrad)"/>
+    </g>
+    <rect x="672" y="120" width="54" height="7" rx="3.5" fill="#1e293b" opacity="0.8"/>
+    <rect x="672" y="134" width="40" height="6" rx="3" fill="#94a3b8"/>
+  </g>
+
+  <!-- Floating Card 3: Analytics Mini Chart (mid-right) -->
+  <g class="float-3" filter="url(#cardShadow)">
+    <rect x="640" y="240" width="114" height="76" rx="12" fill="#ffffff"/>
+    <rect x="658" y="272" width="12" height="26" rx="3" fill="#a7f3d0" class="bar-1"/>
+    <rect x="678" y="258" width="12" height="40" rx="3" fill="#20c997" class="bar-2"/>
+    <rect x="698" y="266" width="12" height="32" rx="3" fill="#198754" class="bar-3"/>
+    <rect x="718" y="252" width="12" height="46" rx="3" fill="#146c43" class="bar-4"/>
+  </g>
+
+  <!-- Floating Card 4: Build Status Pill (mid-left) -->
+  <g class="float-4" filter="url(#cardShadow)">
+    <rect x="28" y="260" width="146" height="44" rx="22" fill="#ffffff"/>
+    <circle cx="52" cy="282" r="11.5" fill="#198754"/>
+    <path d="M47,282 L50.5,285.5 L58,278" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="72" y="287" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#1e293b">CI Passed</text>
+  </g>
+
+  <!-- Subtle signature -->
+  <text x="400" y="582" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" letter-spacing="0.6" fill="#94a3b8" opacity="0.8">Andrew Guk · ukie.me</text>
+</svg>

@@ -8,6 +8,6 @@ title_additional:
 permalink: /blog/
 published: true
 
-main_img: /assets/programmer-3.gif
-main_img_comment: Image by Keo Dara
+main_img: /assets/programmer.svg
+main_img_comment: Animated developer workspace illustration
 ---
