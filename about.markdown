@@ -11,6 +11,16 @@ description_long: >
   My recent work focuses on multi-tenant SaaS, analytics platforms, and AI-enabled products using Go and Ruby on Rails on the backend alongside TypeScript, Vue/Nuxt, and React/Next.js on the front end.
   As a Claude Certified Developer, I integrate LLM capabilities (Anthropic Claude, Azure OpenAI, Azure AI Foundry), design semantic analytics layers, and drive spec-driven, AI-assisted engineering workflows.
 
+projects:
+  - name: rostemo.com
+    role: Co-founder
+    url: https://rostemo.com
+    description: "Plant catalog and comparison platform for landscape designers, nurseries, and gardeners — search, filter, and compare trees, shrubs, and perennials by size, shape, and seasonal look."
+  - name: Sift
+    role: Founder
+    url: http://sift.ukie.me
+    description: "Browser extension for focused in-page search — narrow search to a chosen area, highlight multiple phrases with color coding, follow matches across pages, and save snippets locally."
+
 skills:
   - TypeScript
   - JavaScript
