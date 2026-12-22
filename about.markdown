@@ -49,6 +49,28 @@ certifications:
       - label: Implementation Expert
         url: https://verify.skilljar.com/c/3gxtfz3pvneg
 
+open_source:
+  - name: usql
+    language: JavaScript
+    url: https://github.com/gukandrew/usql
+    description: "Tiny, zero-dependency SQL query generator."
+  - name: roku-uiptv
+    language: BrightScript
+    url: https://github.com/gukandrew/roku-uiptv
+    description: "Modified Roku IPTV app with Ukrainian interface and channels."
+  - name: FRSH
+    language: Go
+    url: https://github.com/gukandrew/FRSH
+    description: "Sync utility over SSH/RSync with TAR compression support."
+  - name: GRRSS
+    language: Ruby / Go
+    url: https://github.com/gukandrew/GRRSS
+    description: "RSS app built with Ruby on Rails and Go."
+  - name: ruby_proxx
+    language: Ruby
+    url: https://github.com/gukandrew/ruby_proxx
+    description: "Console game implemented in Ruby."
+
 skills:
   - TypeScript
   - JavaScript
