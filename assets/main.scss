@@ -50,3 +50,18 @@ details[open] {
     display: block;
   }
 }
+
+.cert-link {
+  font-size: 0.78rem;
+  line-height: 1.6;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+
+  i {
+    font-size: 0.65rem;
+  }
+
+  &:hover {
+    background-color: $gray-200 !important;
+    border-color: $primary !important;
+  }
+}

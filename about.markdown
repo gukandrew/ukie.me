@@ -21,6 +21,34 @@ projects:
     url: http://sift.ukie.me
     description: "Browser extension for focused in-page search — narrow search to a chosen area, highlight multiple phrases with color coding, follow matches across pages, and save snippets locally."
 
+certifications:
+  - name: Claude Certified Developer - Foundations
+    issuer: Anthropic
+    period: Nov 2026 – Nov 2027
+    links:
+      - label: Credly
+        url: https://www.credly.com/earner/earned/badge/3cf673ff-c600-4b04-8e2e-f6bfad9cddc0
+  - name: Copilot
+    issuer: Zendesk
+    period: Dec 2026 – Dec 2027
+    links:
+      - label: L1 Sales
+        url: https://verify.skilljar.com/c/nh5z9j7t42v2
+      - label: L2 Presales
+        url: https://verify.skilljar.com/c/jqus9n2n5yk3
+      - label: L3 Implementation
+        url: https://verify.skilljar.com/c/z9k69e6oerm8
+  - name: AI Agents
+    issuer: Zendesk
+    period: Nov 2026 – Dec 2027
+    links:
+      - label: L1 Sales
+        url: https://verify.skilljar.com/c/y9wcuxqjd3iy
+      - label: L2 Pre-sales
+        url: https://verify.skilljar.com/c/eh7ncsk46umo
+      - label: Implementation Expert
+        url: https://verify.skilljar.com/c/3gxtfz3pvneg
+
 skills:
   - TypeScript
   - JavaScript
