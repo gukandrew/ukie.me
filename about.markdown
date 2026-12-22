@@ -16,7 +16,7 @@ projects:
     role: Co-founder
     url: https://rostemo.com
     description: "Plant catalog and comparison platform for landscape designers, nurseries, and gardeners — search, filter, and compare trees, shrubs, and perennials by size, shape, and seasonal look."
-  - name: Sift
+  - name: "Sift: Multi-Keyword Find & Highlight"
     role: Founder
     url: http://sift.ukie.me
     description: "Browser extension for focused in-page search — narrow search to a chosen area, highlight multiple phrases with color coding, follow matches across pages, and save snippets locally."
