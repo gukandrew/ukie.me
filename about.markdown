@@ -28,6 +28,12 @@ certifications:
     links:
       - label: Credly
         url: https://www.credly.com/earner/earned/badge/3cf673ff-c600-4b04-8e2e-f6bfad9cddc0
+  - name: Vue - The Complete Guide (incl. Router & Composition API)
+    issuer: Udemy
+    period: Apr 2025
+    links:
+      - label: Udemy
+        url: https://www.udemy.com/certificate/UC-587d9bbe-b81e-453d-bc69-8c62f60d7b1b/
   - name: Copilot
     issuer: Zendesk
     period: Dec 2026 – Dec 2027
